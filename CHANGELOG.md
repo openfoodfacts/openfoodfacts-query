@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.1](https://github.com/openfoodfacts/openfoodfacts-query/compare/v0.6.0...v0.6.1) (2026-12-07)
+
+
+### Chore & Maintenance
+
+* **deps-dev:** bump the deps-dev group with 2 updates ([#436](https://github.com/openfoodfacts/openfoodfacts-query/issues/436)) ([13b23ce](https://github.com/openfoodfacts/openfoodfacts-query/commit/13b23ce63df3a53a8a3ed3c825903f8b00aa27a5))
+* **deps:** bump the deps-production group across 1 directory with 4 updates ([#435](https://github.com/openfoodfacts/openfoodfacts-query/issues/435)) ([49ea6fb](https://github.com/openfoodfacts/openfoodfacts-query/commit/49ea6fb9f690aa03685ca01812ff4dfe40a03983))
+
 ## [0.6.0](https://github.com/openfoodfacts/openfoodfacts-query/compare/v0.5.6...v0.6.0) (2026-12-04)
 
 
