@@ -66,7 +66,7 @@ async def aggregate(
         sql_fragments = []
         params = [collection_id]
         loaded_tags = await get_loaded_tags(transaction)
-        filter = [stage.match for stage in stages if stage.match][0]
+        filter = next((stage.match for stage in stages if stage.match), None)
         group = [stage.group for stage in stages if stage.group][0]
         # We only currently support grouping by one field
         tag = group.id.value[1:]
