@@ -22,7 +22,7 @@ workflows:
     '.github/workflows/label.yml':
         - 'actions/labeler@v7.0.0'
     '.github/workflows/release-please.yml':
-        - 'googleapis/release-please-action@v5.0.2'
+        - 'googleapis/release-please-action@v5.0.3'
     '.github/workflows/semantic-pr.yml':
         - 'amannn/action-semantic-pull-request@v6.1.4'
 dependencies:
@@ -81,9 +81,9 @@ dependencies:
         commit: 'sha1-5a908a24814494009c4bb27c242ea38c93c593be'
         owner_id: 25503917
         repo_id: 233649566
-    'googleapis/release-please-action@v5.0.2':
-        ref: 'v5.0.2'
-        commit: 'sha1-668c1de704f17c706ec89857d41bc761a4835d9a'
+    'googleapis/release-please-action@v5.0.3':
+        ref: 'v5.0.3'
+        commit: 'sha1-551209b7dd10cb61b2fbcdce28aa097d1e689759'
         owner_id: 16785467
         repo_id: 262236530
     'toshimaru/auto-author-assign@v3.1.1':
