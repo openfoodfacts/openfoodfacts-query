@@ -166,6 +166,22 @@ async def test_aggregate_obsolete():
         assert response_data[0]["count"] == 1
 
 
+async def test_aggregate_without_match():
+    async with get_transaction() as transaction:
+        tags = await create_test_tags(transaction)
+
+    group = {"$group": {"_id": "$origins_tags"}}
+    async with get_test_client() as client:
+        unfiltered = await client.post("/aggregate?obsolete=1", json=[group])
+        explicitly_unfiltered = await client.post(
+            "/aggregate?obsolete=1", json=[{"$match": {}}, group]
+        )
+
+    assert unfiltered.status_code == status.HTTP_200_OK
+    assert unfiltered.json() == explicitly_unfiltered.json()
+    assert {"_id": tags.origin_value, "count": 1} in unfiltered.json()
+
+
 async def test_find_just_code():
     tags = await create_tags_and_scans()
     async with get_test_client() as client:
