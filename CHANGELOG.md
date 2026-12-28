@@ -1,5 +1,27 @@
 # Changelog
 
+## [0.6.1](https://github.com/openfoodfacts/openfoodfacts-query/compare/v0.6.0...v0.6.1) (2026-12-28)
+
+
+### Chore & Maintenance
+
+* **deps-dev:** bump the deps-dev group with 2 updates ([#436](https://github.com/openfoodfacts/openfoodfacts-query/issues/436)) ([13b23ce](https://github.com/openfoodfacts/openfoodfacts-query/commit/13b23ce63df3a53a8a3ed3c825903f8b00aa27a5))
+* **deps-dev:** bump the deps-dev group with 2 updates ([#442](https://github.com/openfoodfacts/openfoodfacts-query/issues/442)) ([dd12382](https://github.com/openfoodfacts/openfoodfacts-query/commit/dd123822db882c11326208a6ae7eafcd37984afe))
+* **deps-dev:** bump the deps-dev group with 4 updates ([#447](https://github.com/openfoodfacts/openfoodfacts-query/issues/447)) ([d97cf6c](https://github.com/openfoodfacts/openfoodfacts-query/commit/d97cf6cf38acac25a3cc6415330dd7f4b450b1c7))
+* **deps-dev:** bump the deps-dev group with 4 updates ([#450](https://github.com/openfoodfacts/openfoodfacts-query/issues/450)) ([8f67dd0](https://github.com/openfoodfacts/openfoodfacts-query/commit/8f67dd06357fd4e97919cc3d97574e1e52db480a))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 in the deps-github-actions group ([#440](https://github.com/openfoodfacts/openfoodfacts-query/issues/440)) ([8959517](https://github.com/openfoodfacts/openfoodfacts-query/commit/89595175e0a27eff2dcb6edb27ea7ba32cc6fde6))
+* **deps:** bump googleapis/release-please-action from 5.0.2 to 5.0.3 in the deps-github-actions group ([#445](https://github.com/openfoodfacts/openfoodfacts-query/issues/445)) ([5de3d5e](https://github.com/openfoodfacts/openfoodfacts-query/commit/5de3d5e59004f37bdadfe3fae506a49c4c914c26))
+* **deps:** bump googleapis/release-please-action from 5.0.3 to 5.0.4 in the deps-github-actions group ([#448](https://github.com/openfoodfacts/openfoodfacts-query/issues/448)) ([b566b34](https://github.com/openfoodfacts/openfoodfacts-query/commit/b566b34b02d793ab8515968c1d75a6a1fa8b57a3))
+* **deps:** bump the deps-production group across 1 directory with 3 updates ([#449](https://github.com/openfoodfacts/openfoodfacts-query/issues/449)) ([01b1a9b](https://github.com/openfoodfacts/openfoodfacts-query/commit/01b1a9b131216d373d1b49e21b813f1307bbc12b))
+* **deps:** bump the deps-production group across 1 directory with 4 updates ([#435](https://github.com/openfoodfacts/openfoodfacts-query/issues/435)) ([49ea6fb](https://github.com/openfoodfacts/openfoodfacts-query/commit/49ea6fb9f690aa03685ca01812ff4dfe40a03983))
+* **deps:** bump the deps-production group across 1 directory with 4 updates ([#441](https://github.com/openfoodfacts/openfoodfacts-query/issues/441)) ([3486a75](https://github.com/openfoodfacts/openfoodfacts-query/commit/3486a75360ae68920bc6794da86e59c19c8175ef))
+* **deps:** bump the deps-production group across 1 directory with 4 updates ([#446](https://github.com/openfoodfacts/openfoodfacts-query/issues/446)) ([8e4b74c](https://github.com/openfoodfacts/openfoodfacts-query/commit/8e4b74cc1026af4b4411ba832c7ea5ede2a94ea5))
+
+
+### Continuous Integration
+
+* add Verify Actions Lock workflow ([#444](https://github.com/openfoodfacts/openfoodfacts-query/issues/444)) ([6b18072](https://github.com/openfoodfacts/openfoodfacts-query/commit/6b18072dc24182b5ac57459128bc1e3b3c492dea))
+
 ## [0.6.0](https://github.com/openfoodfacts/openfoodfacts-query/compare/v0.5.6...v0.6.0) (2026-12-04)
 
 
